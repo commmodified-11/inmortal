@@ -161,7 +161,7 @@ footer {
 }
 
 .footer-image img {
-    width: 90px;
-    height: 90px;
+    width: 30px;
+    height: 30px;
     object-fit: cover;
 }
