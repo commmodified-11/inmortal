@@ -153,3 +153,15 @@ footer {
     font-weight: 400;
     letter-spacing: -1.5px;
 }
+
+.footer-image {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.footer-image img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+}
