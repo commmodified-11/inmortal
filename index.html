@@ -1,11 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>inmortal</title>
+    <title>INMORTAL</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,16 +15,42 @@
 
     <main>
 
-        <section class="intro">
+        <div class="title-frame">
 
-            <div class="title-frame">
-                <h1>Xzavier Mauro</h1>
-                <img src="flicker.gif" alt="">
+            <h1>Xzavier Mauro</h1>
+
+            <!-- CARRUSEL DE PROYECTOS -->
+
+            <div class="project-carousel">
+
+                <button class="arrow arrow-left" id="prev" aria-label="Proyecto anterior">
+                    ‹
+                </button>
+
+                <a href="hostil.html" class="preview" id="project-link">
+
+                    <img
+                        src="thumbails/project_1.png"
+                        id="project-image"
+                        alt="HOSTIL"
+                    >
+
+                    <div class="video-label" id="project-label">
+                        HOSTIL (UNOFFICIAL)
+                    </div>
+
+                </a>
+
+                <button class="arrow arrow-right" id="next" aria-label="Proyecto siguiente">
+                    ›
+                </button>
+
             </div>
 
-            <p></p>
+        </div>
 
-        </section>
+
+        <!-- DESCARGAS -->
 
         <section class="downloads">
 
@@ -46,10 +73,10 @@
             </div>
 
             <div class="download">
-                <h2>GLITTER</h2>
-                <p>Fondo de pantalla animado.</p>
-                <img src="thumbails/Glitteer.png" alt="">
-                <a href="downloads/Glitter - Live Wallpaper.zip">
+                <h2>LOVE GLITTER</h2>
+                <p>Fondo de pantalla.</p>
+                <img src="thumbails/LOVEGLITTERv1.png" alt="">
+                <a href="downloads/Love Glitter.zip">
                     DOWNLOAD
                 </a>
             </div>
@@ -58,10 +85,70 @@
 
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        <span>Xzavier Mauro®</span>
-        <span>2027</span>
+        <span></span>
+        <span>© Xzavier Mauro 2027</span>
+        <span></span>
     </footer>
+
+
+    <!-- JAVASCRIPT DEL CARRUSEL -->
+
+    <script>
+
+        const projects = [
+
+            {
+                image: "thumbails/project_1.png",
+                title: "HOSTIL (UNOFFICIAL)",
+                link: "hostil.html"
+            },
+
+            {
+                image: "thumbails/project_2.png",
+                title: "MODULARITY",
+                link: "project_2.html"
+            },
+
+            {
+                image: "thumbails/project_3.png",
+                title: "BLOOD FLOW",
+                link: "project_3.html"
+            }
+
+        ];
+
+        let currentProject = 0;
+
+        const image = document.getElementById("project-image");
+        const label = document.getElementById("project-label");
+        const link = document.getElementById("project-link");
+
+        function showProject(index) {
+
+            currentProject = (index + projects.length) % projects.length;
+
+            image.src = projects[currentProject].image;
+            image.alt = projects[currentProject].title;
+
+            label.textContent = projects[currentProject].title;
+
+            link.href = projects[currentProject].link;
+
+        }
+
+        document.getElementById("next").addEventListener("click", () => {
+            showProject(currentProject + 1);
+        });
+
+        document.getElementById("prev").addEventListener("click", () => {
+            showProject(currentProject - 1);
+        });
+
+    </script>
 
 </body>
 </html>
