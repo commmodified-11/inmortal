@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -22,39 +23,49 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 30px;
+    padding: 40px 25px;
 }
 
 .bio-container {
     width: 100%;
-    max-width: 520px;
+    max-width: 440px;
+    margin: auto;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .bio-container h1 {
+    width: 100%;
     color: #ff010192;
     font-family: 'DigitalHex', sans-serif;
-    font-size: clamp(30px, 5vw, 48px);
+    font-size: clamp(32px, 5vw, 48px);
     font-weight: 400;
     letter-spacing: 3px;
-    margin-bottom: 35px;
+    line-height: 1.2;
+    margin-bottom: 42px;
+    text-align: center;
 }
 
 .bio-container p {
+    width: 100%;
+    max-width: 390px;
     color: #888;
     font-size: 13px;
     line-height: 1.9;
-    margin-bottom: 22px;
+    text-align: center;
+    margin-bottom: 24px;
 }
 
 .bio-container a {
     display: inline-block;
-    margin-top: 25px;
+    margin-top: 24px;
     color: #888;
     font-size: 11px;
     letter-spacing: 2px;
     text-decoration: none;
-    transition: color 0.3s;
+    transition: color 0.3s ease;
 }
 
 .bio-container a:hover {
@@ -68,14 +79,22 @@ main {
 
 @media (max-width: 500px) {
     main {
-        padding: 25px;
+        padding: 35px 25px;
     }
 
     .bio-container {
         max-width: 100%;
     }
 
+    .bio-container h1 {
+        font-size: 34px;
+        margin-bottom: 35px;
+    }
+
     .bio-container p {
+        max-width: 340px;
         font-size: 12px;
+        line-height: 1.9;
+        margin-bottom: 20px;
     }
 }
