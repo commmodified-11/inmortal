@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    background: #000;
+}
+
+body {
+    color: #888;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.bio-container {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+}
+
+.bio-container h1 {
+    color: #ff010192;
+    font-family: 'DigitalHex', sans-serif;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.bio-container p {
+    color: #888;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.bio-container a {
+    display: inline-block;
+    margin-top: 25px;
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.bio-container a:hover {
+    color: white;
+}
+
+@font-face {
+    font-family: 'DigitalHex';
+    src: url('font/Modern Thrash Slant Demo.otf') format('opentype');
+}
+
+@media (max-width: 500px) {
+    main {
+        padding: 25px;
+    }
+
+    .bio-container {
+        max-width: 100%;
+    }
+
+    .bio-container p {
+        font-size: 12px;
+    }
+}
