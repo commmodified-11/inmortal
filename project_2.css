@@ -145,3 +145,12 @@ footer {
     letter-spacing: 0.5px;
     text-align: center;
 }
+
+@font-face {
+    font-family: 'Amazing Views';
+    src: url('font/Amazing\ Views.ttf') format('truetype');
+}
+
+footer {
+    font-family: 'Amazing Views';
+}
