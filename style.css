@@ -409,3 +409,12 @@ footer {
 .bio-link:hover {
     color: white;
 }
+
+@font-face {
+    font-family: 'Amazing Views';
+    src: url('font/Amazing\ Views.ttf') format('truetype');
+}
+
+footer {
+    font-family: 'Amazing Views';
+}
